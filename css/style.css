@@ -1,0 +1,142 @@
+
+body { 
+  font-family: Arial; }
+
+
+.nav-item{  
+  border-bottom: 1px solid transparent;
+  transition: linear .33s;
+}
+
+.nav-item:hover{
+      border-bottom: 1px solid blue;
+  }
+
+.menu ul li a{
+  font-size:22px;
+  font-weight:700;
+  color:darkblue !important;
+  padding:0 50px !important;
+  
+}
+.menu ul li:last-child a{
+  padding-right:0  ;
+}
+
+
+.content_1{
+  color:blue;
+}
+
+.content_2{
+  color:darkblue;
+}
+
+.w_types { 
+  padding: 80px 0;
+  margin-bottom:4px; }
+
+.serve { 
+  padding:20px 60px;
+  margin:0 80px;
+  background-color:blue; }
+
+.o_serve{
+  color:white;
+}
+
+.cal{
+  color:darkblue;
+} 
+
+#slider {
+  width: 300px;
+  margin:auto ;
+}
+
+#custom-handle {
+  width: 3em;
+  height: 1.6em;
+  top: 50%;
+  margin-top: -.8em;
+  text-align: center;
+  line-height: 1.6em;
+}
+
+#contact h2.contac_1 {
+  color: darkblue;
+}
+
+  label {
+    display: inline-block; width: 5em;
+  }
+  
+  fieldset div {
+    margin-bottom: 2em;
+  }
+  
+  fieldset .help {
+    display: inline-block;
+  }
+  
+  .ui-tooltip {
+    width: 210px;
+  }
+
+  footer { 
+  background:#222; 
+  color:white; 
+  padding:20px; }
+
+#stats, #labels {
+  padding-top: 4px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  background:blue;
+  color: white;
+}
+
+.counter {
+  font-size: 40px;
+  width: 30px;
+}
+
+#Grid {
+  list-style: none;
+  padding: 2px auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#Grid .mix {
+  width: 100px;
+  height: 100px;
+  margin: 10px 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+#Grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px; /* optional nice look */
+  }
+
+.filter, .sort {
+  cursor: pointer;
+  display: inline-block;
+  margin:5px 40px;
+  padding:5px 30px;
+  background-color: blue;
+  color: white;
+}
+
+
+
+
+
+  
